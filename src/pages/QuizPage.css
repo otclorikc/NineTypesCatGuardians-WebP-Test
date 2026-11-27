@@ -1945,16 +1945,6 @@ backdrop-filter: blur(4px);
    本轮最终调整：QuizPage
 ========================================= */
 
-/* PC：整体按80%显示，保持原有内部比例 */
-@media (min-width: 601px) {
-  .quiz {
-    zoom: 0.8;
-    width: 125%;
-    height: 125vh;
-    min-height: 125vh;
-  }
-}
-
 /* Mobile：恢复正常比例，避免继承PC缩放 */
 @media (max-width: 600px) {
   .quiz {

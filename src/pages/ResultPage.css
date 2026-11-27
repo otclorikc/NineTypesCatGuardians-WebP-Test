@@ -927,29 +927,6 @@
   }
 }
 
-/* =====================================================
-   PC 窗口适配
-   固定内部设计比例，按窗口尺寸整体缩小
-===================================================== */
-
-@media (min-width: 1200px) and (max-width: 1399px) {
-  .result__desktop-frame {
-    zoom: 0.72;
-  }
-}
-
-@media (min-width: 1000px) and (max-width: 1199px) {
-  .result__desktop-frame {
-    zoom: 0.62;
-  }
-}
-
-@media (min-width: 768px) and (max-width: 999px) {
-  .result__desktop-frame {
-    zoom: 0.52;
-  }
-}
-
 /* =========================================
    本轮最终调整：ResultPage
 ========================================= */
