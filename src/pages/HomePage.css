@@ -640,14 +640,14 @@
 ========================================= */
 
 /* PC */
+
 @media (min-width: 601px) {
   /* 整个 PC 首页默认缩放至 0.8 */
   .home {
+    zoom: 0.8;
     width: 125%;
     height: 125vh;
     min-height: 125vh;
-    transform: scale(0.8);
-    transform-origin: top left;
   }
 
   /* 合照模块与下方模块拉开距离 */
