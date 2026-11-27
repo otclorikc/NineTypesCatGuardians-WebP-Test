@@ -718,4 +718,54 @@
               margin-top: 8px;
                 }
                 }
-                
+/* B站视频自适应容器 */
+.home__media-placeholder {
+  overflow: hidden;
+}
+
+.home__media-placeholder iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* 众筹提示弹窗 */
+.home__crowdfunding-mask {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.home__crowdfunding-dialog {
+  position: relative;
+  width: min(320px, 90%);
+  padding: 38px 24px;
+  box-sizing: border-box;
+  border: 1px solid #c5a059;
+  border-radius: 18px;
+  background: #1c1814;
+  color: #e5c07b;
+  text-align: center;
+}
+
+.home__crowdfunding-dialog p {
+  margin: 0;
+  font-size: 17px;
+}
+
+.home__crowdfunding-close {
+  position: absolute;
+  top: 6px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  color: #e5c07b;
+  font-size: 26px;
+  cursor: pointer;
+}

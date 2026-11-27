@@ -66,6 +66,7 @@ useLayoutEffect(() => {
 
 const posterRef = useRef<HTMLImageElement>(null);
 const [isDownloading, setIsDownloading] = useState(false);
+const [downloadSuccess, setDownloadSuccess] = useState(false);
 
 
   function viewSecondary() {
@@ -139,6 +140,11 @@ const [isDownloading, setIsDownloading] = useState(false);
       document.body.appendChild(link);
       link.click();
       link.remove();
+      setDownloadSuccess(true);
+
+window.setTimeout(() => {
+  setDownloadSuccess(false);
+}, 3500);
 
       window.setTimeout(() => {
         URL.revokeObjectURL(url);
@@ -275,7 +281,7 @@ const [isDownloading, setIsDownloading] = useState(false);
               type="button"
               onClick={() => setShowShare(true)}
             >
-              ✦ 分享结果，看专属动画 ✦
+              ✦ 分享结果，得专属海报 ✦
             </button>
 
             <button
@@ -394,7 +400,7 @@ const [isDownloading, setIsDownloading] = useState(false);
             type="button"
             onClick={() => setShowShare(true)}
           >
-            ✦ 分享测试结果，看专属动画 ✦
+            ✦ 分享测试结果，得专属海报 ✦
           </button>
 
           <div className="result__mobile-actions-row">
@@ -459,8 +465,14 @@ const [isDownloading, setIsDownloading] = useState(false);
   onClick={downloadPoster}
   disabled={isDownloading}
 >
-  下载高清海报
+  {isDownloading ? "正在生成海报…" : "下载高清海报"}
 </button>
+
+{downloadSuccess && (
+  <p className="result-share__success" role="status">
+    ✦ 海报已开始下载，请在下载列表中查看 ✦
+  </p>
+)}
 
             <p className="result-share__footer">
               异境凉茶铺｜九大体质檐主守护星｜深圳千雪影业有限公司
