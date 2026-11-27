@@ -1,13 +1,12 @@
 # Nine Types - Cat Guardians Test
 
 CoverPage
-QuizPage
-ResultPage
-HomePage
+QuizPage （32questions）
+ResultPage （9results）
+HomePage （funding pending）
 
 When complete the test, there will be up to two results.
 Each result has its own share poster for saving, if there is secondary type of result, then users need to switch to secondary type page to download the poster.
-*Html-to-image function remains untested.
 
 Desktop ver. and Mobile ver. were automatically differed by min-width＞601px.
 
