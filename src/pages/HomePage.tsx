@@ -227,7 +227,7 @@ export default function HomePage({ onStart }: HomePageProps) {
 
       <section className="home__bottom">
         <div className="home__media-panel">
-          <h2>📺 B站正版动画番剧 · 《异境凉茶铺》</h2>
+          <h2>📺 B站动画番剧 · 《异境凉茶铺》</h2>
           <div className="home__media-placeholder">
             <span>▶ 点击播放官方先行预告PV</span>
           </div>
@@ -236,7 +236,7 @@ export default function HomePage({ onStart }: HomePageProps) {
         <div className="home__support-panel">
           <h2>🐾 星心解忧 · 青少年情绪关怀与心理支持服务</h2>
           <div className="home__support-placeholder">
-            <p>已累计向心理健康公益捐助资金 万元</p>
+            <p>已累计向心理健康公益捐助资金 5 万元</p>
             <span>
               参与潮玩众筹，深圳市关爱行动公益基金会即捐赠 元
             </span>
