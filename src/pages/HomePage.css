@@ -642,19 +642,21 @@
 /* PC */
 
 @media (min-width: 601px) {
-  /* 整个 PC 首页默认缩放至 0.8 */
-
-.home {
-  zoom: 0.8;
-  width: 125%;
-  height: 125vh;
-  height: 125dvh;
-  min-height: 125vh;
-  min-height: 125dvh;
-  background-size: 100% 100%;
-  background-position: center;
-  background-repeat: no-repeat;
-}
+  /* PC 首页固定视口，整体保留 0.8 缩放 */
+  .home {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 125vw;
+    height: 125vh;
+    height: 125dvh;
+    min-height: 0;
+    zoom: 0.8;
+    overflow: hidden;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
 
   /* 合照模块与下方模块拉开距离 */
   .home__bottom {
