@@ -16,14 +16,14 @@
   background-size: 100% 100%;
 }
 
-.quiz--group-1 { background-image: url("/assets/bg/asset_bg_test_pc_01.webp"); }
-.quiz--group-2 { background-image: url("/assets/bg/asset_bg_test_pc_02.webp"); }
-.quiz--group-3 { background-image: url("/assets/bg/asset_bg_test_pc_03.webp"); }
-.quiz--group-4 { background-image: url("/assets/bg/asset_bg_test_pc_04.webp"); }
-.quiz--group-5 { background-image: url("/assets/bg/asset_bg_test_pc_05.webp"); }
-.quiz--group-6 { background-image: url("/assets/bg/asset_bg_test_pc_06.webp"); }
-.quiz--group-7 { background-image: url("/assets/bg/asset_bg_test_pc_07.webp"); }
-.quiz--group-8 { background-image: url("/assets/bg/asset_bg_test_pc_08.webp"); }
+.quiz--group-1 { background-image: var(--quiz-bg-pc-01); }
+.quiz--group-2 { background-image: var(--quiz-bg-pc-02); }
+.quiz--group-3 { background-image: var(--quiz-bg-pc-03); }
+.quiz--group-4 { background-image: var(--quiz-bg-pc-04); }
+.quiz--group-5 { background-image: var(--quiz-bg-pc-05); }
+.quiz--group-6 { background-image: var(--quiz-bg-pc-06); }
+.quiz--group-7 { background-image: var(--quiz-bg-pc-07); }
+.quiz--group-8 { background-image: var(--quiz-bg-pc-08); }
 
 /* =========================
    猫咪与文案框
@@ -94,7 +94,7 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: url("/assets/illustrations/asset_illustrated_popover_test_questionmatrix_pc.png")
+  background: var(--quiz-progress-pc)
     center / 100% 100% no-repeat;
 }
 
@@ -147,7 +147,8 @@
   height: 629px;
   transform: translateX(-50%);
   box-sizing: border-box;
-  background: url("/assets/illustrations/asset_illustrated_popover_test_content_pc.png")
+  background: var(--quiz-content-pc)
+
     center / 100% 100% no-repeat;
 }
 
@@ -362,14 +363,14 @@
     background-size: 100% 100%;
   }
 
-  .quiz--group-1 { background-image: url("/assets/bg/asset_bg_test_mobile_01.webp"); }
-  .quiz--group-2 { background-image: url("/assets/bg/asset_bg_test_mobile_02.webp"); }
-  .quiz--group-3 { background-image: url("/assets/bg/asset_bg_test_mobile_03.webp"); }
-  .quiz--group-4 { background-image: url("/assets/bg/asset_bg_test_mobile_04.webp"); }
-  .quiz--group-5 { background-image: url("/assets/bg/asset_bg_test_mobile_05.webp"); }
-  .quiz--group-6 { background-image: url("/assets/bg/asset_bg_test_mobile_06.webp"); }
-  .quiz--group-7 { background-image: url("/assets/bg/asset_bg_test_mobile_07.webp"); }
-  .quiz--group-8 { background-image: url("/assets/bg/asset_bg_test_mobile_08.webp"); }
+  .quiz--group-1 { background-image: var(--quiz-bg-mobile-01); }
+  .quiz--group-2 { background-image: var(--quiz-bg-mobile-02); }
+  .quiz--group-3 { background-image: var(--quiz-bg-mobile-03); }
+  .quiz--group-4 { background-image: var(--quiz-bg-mobile-04); }
+  .quiz--group-5 { background-image: var(--quiz-bg-mobile-05); }
+  .quiz--group-6 { background-image: var(--quiz-bg-mobile-06); }
+  .quiz--group-7 { background-image: var(--quiz-bg-mobile-07); }
+  .quiz--group-8 { background-image: var(--quiz-bg-mobile-08); }
 
   /* 猫咪图标与文案框 */
   .quiz__cat {
@@ -411,7 +412,7 @@ backdrop-filter: blur(4px);
   }
 
   .quiz__progress-bg {
-    background-image: url("/assets/illustrations/asset_illustrated_popover_question_matrix_mobile.png");
+background-image: var(--quiz-progress-mobile);
   }
 
   .quiz__progress-content {
@@ -796,9 +797,7 @@ backdrop-filter: blur(4px);
   }
 
   .quiz__progress-bg {
-    background-image: url(
-      "/assets/illustrations/asset_illustrated_popover_question_matrix_mobile.png"
-    );
+    background-image: var(--quiz-progress-mobile);
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -2015,35 +2014,35 @@ body:has(.quiz)::before {
 
 /* PC 背景 */
 body:has(.quiz--group-1)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_01.webp");
+  background-image: var(--quiz-bg-pc-01);
 }
 
 body:has(.quiz--group-2)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_02.webp");
+  background-image: var(--quiz-bg-pc-02);
 }
 
 body:has(.quiz--group-3)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_03.webp");
+  background-image: var(--quiz-bg-pc-03);
 }
 
 body:has(.quiz--group-4)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_04.webp");
+  background-image: var(--quiz-bg-pc-04);
 }
 
 body:has(.quiz--group-5)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_05.webp");
+  background-image: var(--quiz-bg-pc-05);
 }
 
 body:has(.quiz--group-6)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_06.webp");
+  background-image: var(--quiz-bg-pc-06);
 }
 
 body:has(.quiz--group-7)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_07.webp");
+  background-image: var(--quiz-bg-pc-07);
 }
 
 body:has(.quiz--group-8)::before {
-  background-image: url("/assets/bg/asset_bg_test_pc_08.webp");
+  background-image: var(--quiz-bg-pc-08);
 }
 
 /* quiz 自身不再显示背景，避免背景重复 */
@@ -2106,35 +2105,35 @@ body:has(.quiz--group-8)::before {
 
   /* 移动端背景 */
   body:has(.quiz--group-1)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_01.webp");
+    background-image: var(--quiz-bg-mobile-01);
   }
 
   body:has(.quiz--group-2)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_02.webp");
+    background-image: var(--quiz-bg-mobile-02);
   }
 
   body:has(.quiz--group-3)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_03.webp");
+    background-image: var(--quiz-bg-mobile-03);
   }
 
   body:has(.quiz--group-4)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_04.webp");
+    background-image: var(--quiz-bg-mobile-04);
   }
 
   body:has(.quiz--group-5)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_05.webp");
+    background-image: var(--quiz-bg-mobile-05);
   }
 
   body:has(.quiz--group-6)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_06.webp");
+    background-image: var(--quiz-bg-mobile-06);
   }
 
   body:has(.quiz--group-7)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_07.webp");
+    background-image: var(--quiz-bg-mobile-07);
   }
 
   body:has(.quiz--group-8)::before {
-    background-image: url("/assets/bg/asset_bg_test_mobile_08.webp");
+    background-image: var(--quiz-bg-mobile-08);
   }
 
   /* 进度条和猫咪仍然固定在页面顶部 */
