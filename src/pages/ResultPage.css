@@ -931,35 +931,18 @@
    本轮最终调整：ResultPage
 ========================================= */
 
-/* PC：整体固定缩放至 85%，取消旧的 transform 缩放 */
+
+/* =========================================
+   PC 结果页统一缩放
+   统一使用 0.9，避免不同窗口宽度反复覆盖
+========================================= */
+
 @media (min-width: 768px) {
   .result__desktop-frame {
-    zoom: 0.85;
-    transform: none !important;
-    transform-origin: center center;
+    zoom: 0.9;
   }
 }
 
-/* PC：较窄窗口时继续缩小，避免内容出画 */
-@media (min-width: 768px) and (max-width: 899px) {
-  .result__desktop-frame { zoom: 0.55; }
-}
-
-@media (min-width: 900px) and (max-width: 1023px) {
-  .result__desktop-frame { zoom: 0.62; }
-}
-
-@media (min-width: 1024px) and (max-width: 1149px) {
-  .result__desktop-frame { zoom: 0.68; }
-}
-
-@media (min-width: 1150px) and (max-width: 1279px) {
-  .result__desktop-frame { zoom: 0.76; }
-}
-
-@media (min-width: 1280px) and (max-width: 1439px) {
-  .result__desktop-frame { zoom: 0.82; }
-}
 
 /* PC：诊断手册颜色 */
 .result__diagnostic {
